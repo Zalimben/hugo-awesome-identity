@@ -15,9 +15,19 @@
     text-align: center;
     transition: all 0.3s ease-in-out;
   }
+
   .contact:hover {
     background: var(--color-accent);
     color: #fff;
     box-shadow: 0 0 1px 7px var(--color-accent-shadow);
   }
+
 }
+
+@media only screen and (max-width: 320px) {
+  .contacts {
+    display: flex;
+    justify-content: center;
+  }
+}
+
